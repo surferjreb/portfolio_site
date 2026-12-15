@@ -1,0 +1,8 @@
+# Text backup files
+*.bak
+
+# Virtual environment
+.venv
+
+# Database
+*.sqlite3
