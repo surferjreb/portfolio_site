@@ -1,40 +1,44 @@
 
-# Program Title
-### *By: James R Brown*
+# Portfolio Site    
 
-## Description
->
->
->
+### *By: James R Brown*    
 
----
+## Description    
 
-## Dependencies
->
->
+> A protfolio webstie built with Django, display my blog, present my projects, resume, and contact info for employment.    
 
----
 
-## Issues
->
->
+---    
 
----
+## Dependencies    
+
+> Django    
+> ...    
+
+---    
+
+## Issues    
+
+> Only have begun to fight    
+
+---    
 
 ## Fixes
 
->
->
-
----
-
-## Versions
+> ...to be created    
 >
 
----
+---    
 
-## Instructions
->
->
+## Versions    
 
----
+> 0.0    
+
+---    
+
+## Instructions    
+
+> ...to be created.    
+
+---    
+
